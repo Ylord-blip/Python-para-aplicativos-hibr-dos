@@ -1,0 +1,35 @@
+{
+	"folders": [
+		{
+			"path": "../Python-para-aplicativos-hibr-dos"
+		},
+		{
+			"path": "../01_Hello_world"
+		},
+		{
+			"path": "../02_variaveis"
+		},
+		{
+			"path": "../03_tipos_de_dados"
+		},
+		{
+			"path": "../04_concatenacao"
+		},
+		{
+			"path": "../05_entrada_de_dados"
+		},
+		{
+			"path": "../06_tratamento-entrada"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../Python_Curso"
+		},
+		{
+			"path": "../venv"
+		}
+	],
+	"settings": {}
+}
